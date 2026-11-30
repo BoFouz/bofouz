@@ -41,7 +41,11 @@
   <a href="#about" data-ar="عنّي" data-en="About">عنّي</a>
   <a href="#your-voice" data-ar="سجّل صوتك" data-en="Your Voice">سجّل صوتك</a>
   <a href="#testimonials" data-ar="آراء العملاء" data-en="Testimonials">آراء العملاء</a>
-  <a href="#quote">GET A QUOTE</a>
+ <a href="#quote"
+   data-ar="اطلب عرض سعر"
+   data-en="GET A QUOTE">
+  اطلب عرض سعر
+</a>
   <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
 </nav>
 <div class="head-actions"><button id="lang">EN</button><a class="nav-cta" href="#contact" data-ar="خلّنا نشتغل" data-en="Let's work">خلّنا نشتغل</a><button id="menu" class="menu">☰</button></div>
@@ -204,11 +208,21 @@
   </div>
 </section>
   
+
 <section class="quote-section" id="quote">
+
   <div class="quote-heading">
-    <span>LET'S WORK TOGETHER / 06</span>
-    <h2>REQUEST A <em>QUOTE.</em></h2>
-    <p>عندك مشروع؟ عطنا تفاصيله ونرد عليك بعرض سعر مناسب.</p>
+    <span>BOFOUZ / 06</span>
+
+    <h2 data-ar="اطلب <em>عرض سعر.</em>"
+        data-en="REQUEST A <em>QUOTE.</em>">
+      اطلب <em>عرض سعر.</em>
+    </h2>
+
+    <p data-ar="عندك مشروع؟ شاركنا تفاصيله ونرجع لك بعرض سعر مناسب."
+       data-en="Have a project? Tell us about it and we'll get back to you with a quote.">
+      عندك مشروع؟ شاركنا تفاصيله ونرجع لك بعرض سعر مناسب.
+    </p>
   </div>
 
   <form class="quote-form"
@@ -218,36 +232,62 @@
     <input type="hidden" name="_subject" value="New BOFOUZ Quote Request">
     <input type="hidden" name="_template" value="table">
 
-    <input type="text" name="Name" placeholder="الاسم الكامل" required>
-    <input type="tel" name="WhatsApp" placeholder="رقم الواتساب" required>
-    <input type="email" name="Email" placeholder="البريد الإلكتروني" required>
+    <input type="text" name="Name" required
+      data-placeholder-ar="الاسم الكامل"
+      data-placeholder-en="Full name"
+      placeholder="الاسم الكامل">
+
+    <input type="tel" name="WhatsApp" required
+      data-placeholder-ar="رقم الواتساب"
+      data-placeholder-en="WhatsApp number"
+      placeholder="رقم الواتساب">
+
+    <input type="email" name="Email" required
+      data-placeholder-ar="البريد الإلكتروني"
+      data-placeholder-en="Email address"
+      placeholder="البريد الإلكتروني">
 
     <select name="Service" required>
-      <option value="">نوع الخدمة المطلوبة</option>
-      <option>تعليق صوتي للإعلانات</option>
-      <option>أداء شخصيات</option>
-      <option>سرد قصصي أو وثائقي</option>
-      <option>صناعة محتوى</option>
-      <option>أخرى</option>
+      <option value="" data-ar="نوع الخدمة المطلوبة" data-en="Select a service">نوع الخدمة المطلوبة</option>
+      <option value="Voice Over" data-ar="تعليق صوتي للإعلانات" data-en="Commercial Voice Over">تعليق صوتي للإعلانات</option>
+      <option value="Character Acting" data-ar="أداء شخصيات" data-en="Character Acting">أداء شخصيات</option>
+      <option value="Narration" data-ar="سرد قصصي أو وثائقي" data-en="Narration / Documentary">سرد قصصي أو وثائقي</option>
+      <option value="Content Creation" data-ar="صناعة محتوى" data-en="Content Creation">صناعة محتوى</option>
+      <option value="Other" data-ar="أخرى" data-en="Other">أخرى</option>
     </select>
 
     <select name="Language" required>
-      <option value="">لغة التسجيل</option>
-      <option>العربية</option>
-      <option>الإنجليزية</option>
-      <option>العربية والإنجليزية</option>
+      <option value="" data-ar="لغة التسجيل" data-en="Recording language">لغة التسجيل</option>
+      <option value="Arabic" data-ar="العربية" data-en="Arabic">العربية</option>
+      <option value="English" data-ar="الإنجليزية" data-en="English">الإنجليزية</option>
+      <option value="Both" data-ar="العربية والإنجليزية" data-en="Both">العربية والإنجليزية</option>
     </select>
 
-    <input type="text" name="Duration" placeholder="مدة التسجيل المطلوبة">
-    <input type="text" name="Deadline" placeholder="موعد التسليم المطلوب">
+    <input type="text" name="Duration"
+      data-placeholder-ar="مدة التسجيل المطلوبة"
+      data-placeholder-en="Recording duration"
+      placeholder="مدة التسجيل المطلوبة">
 
-    <textarea name="Project Details"
-      placeholder="اكتب تفاصيل المشروع أو أرفق رابط النص..."
-      rows="5" required></textarea>
+    <input type="text" name="Deadline"
+      data-placeholder-ar="موعد التسليم المطلوب"
+      data-placeholder-en="Required deadline"
+      placeholder="موعد التسليم المطلوب">
 
-    <button type="submit">SEND QUOTE REQUEST ↗</button>
+    <textarea name="Project Details" rows="5" required
+      data-placeholder-ar="اكتب تفاصيل المشروع أو رابط النص..."
+      data-placeholder-en="Tell us about your project or share a script link..."
+      placeholder="اكتب تفاصيل المشروع أو رابط النص..."></textarea>
+
+    <button type="submit"
+      data-ar="إرسال طلب عرض السعر ↗"
+      data-en="SEND QUOTE REQUEST ↗">
+      إرسال طلب عرض السعر ↗
+    </button>
+
   </form>
 </section>
+
+  
 
 <section class="contact" id="contact"><div><small>04 / YOUR NEXT PROJECT</small><h2 data-ar="عندك فكرة؟<br><em>خلّنا نسمّعها.</em>" data-en="Got an idea?<br><em>Let's give it a voice.</em>">عندك فكرة؟<br><em>خلّنا نسمّعها.</em></h2><p data-ar="للإعلانات، المشاريع الإعلامية، التعاونات وصناعة المحتوى." data-en="For commercials, media projects, collaborations and content.">للإعلانات، المشاريع الإعلامية، التعاونات وصناعة المحتوى.</p></div><a class="contact-button" href="https://wa.me/96555877380" target="_blank" rel="noopener"><span data-ar="تواصل مع بوفوز على واتساب" data-en="Contact Bofouz on WhatsApp">تواصل مع بوفوز على واتساب</span><b>↗</b></a></section>
 </main>
