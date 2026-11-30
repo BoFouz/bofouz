@@ -227,3 +227,81 @@
     padding: 25px;
   }
 }
+
+.quote-section {
+  background: #f5dc00;
+  color: #111315;
+  padding: 80px 7%;
+}
+
+.quote-heading {
+  max-width: 700px;
+  margin-bottom: 35px;
+}
+
+.quote-heading span {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.quote-heading h2 {
+  font-size: clamp(38px, 7vw, 75px);
+  margin: 18px 0;
+  font-weight: 900;
+}
+
+.quote-heading h2 em {
+  font-style: normal;
+  -webkit-text-stroke: 1px #111315;
+  color: transparent;
+}
+
+.quote-form {
+  max-width: 750px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid #111315;
+  background: transparent;
+  color: #111315;
+  font: inherit;
+  border-radius: 0;
+}
+
+.quote-form textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+}
+
+.quote-form button {
+  grid-column: 1 / -1;
+  padding: 18px;
+  background: #111315;
+  color: white;
+  border: 1px solid #111315;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.quote-form button:hover {
+  background: white;
+  color: #111315;
+}
+
+.quote-form input::placeholder,
+.quote-form textarea::placeholder {
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .quote-form {
+    grid-template-columns: 1fr;
+  }
+}
