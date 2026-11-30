@@ -1,21 +1,34 @@
 
-// LANGUAGE
-const langButton = document.getElementById("lang");
 
-langButton?.addEventListener("click", () => {
-  const english = !document.body.classList.contains("en");
-  const lang = english ? "en" : "ar";
+let lang = 'ar';
 
-  document.body.classList.toggle("en", english);
-  document.documentElement.lang = lang;
-  document.documentElement.dir = english ? "ltr" : "rtl";
+const langButton = document.getElementById('lang');
 
-  document.querySelectorAll("[data-ar][data-en]").forEach(el => {
-    el.innerHTML = el.dataset[lang];
+function setLang(value) {
+  lang = value;
+
+  document.body.classList.toggle('en', value === 'en');
+  document.documentElement.lang = value;
+  document.documentElement.dir = value === 'ar' ? 'rtl' : 'ltr';
+
+  document.querySelectorAll('[data-ar][data-en]').forEach(el => {
+    el.innerHTML = el.dataset[value];
   });
 
-  langButton.textContent = english ? "AR" : "EN";
+  document.querySelectorAll('[data-placeholder-ar][data-placeholder-en]').forEach(el => {
+    el.placeholder = el.dataset[`placeholder${value === 'ar' ? 'Ar' : 'En'}`];
+  });
+
+  if (langButton) {
+    langButton.textContent = value === 'ar' ? 'EN' : 'عربي';
+  }
+}
+
+langButton?.addEventListener('click', () => {
+  setLang(lang === 'ar' ? 'en' : 'ar');
 });
+
+setLang('ar');
 
 // MOBILE MENU
 const menu = document.getElementById("menu");
