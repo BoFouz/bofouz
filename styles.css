@@ -371,3 +371,188 @@
     height: 85px;
   }
 }
+
+/* =================================
+   PREMIUM QUOTE SECTION
+================================= */
+
+.quote-section {
+  position: relative;
+  padding: 100px 7%;
+  background: #f7f5ed;
+  border-top: 1px solid #e8e4d8;
+  border-bottom: 1px solid #e8e4d8;
+}
+
+.quote-heading {
+  max-width: 850px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.quote-heading > span {
+  display: inline-block;
+  font: 700 10px Manrope, sans-serif;
+  letter-spacing: 3px;
+  color: #8a7b00;
+  margin-bottom: 18px;
+}
+
+.quote-heading h2 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.quote-heading p {
+  max-width: 520px;
+  margin: auto;
+  color: #74756f;
+  line-height: 1.9;
+}
+
+.quote-form {
+  max-width: 850px;
+  margin: auto;
+  padding: 38px;
+  background: #fff;
+  border: 1px solid #e9e6dc;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0,0,0,.045);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #e5e2d9;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fbfaf7;
+  color: #111315;
+  font: inherit;
+  outline: none;
+  transition: .2s ease;
+}
+
+.quote-form textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+}
+
+.quote-form input:focus,
+.quote-form select:focus,
+.quote-form textarea:focus {
+  border-color: #c7ad00;
+  background: #fff;
+}
+
+.quote-form button {
+  grid-column: 1 / -1;
+  min-height: 54px;
+  border: 0;
+  border-radius: 7px;
+  background: #111315;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.quote-form button:hover {
+  background: #f5dc00;
+  color: #111315;
+}
+
+
+/* =================================
+   PREMIUM CONTACT SECTION
+================================= */
+
+.contact {
+  position: relative;
+  display: block;
+  padding: 95px 7%;
+  background: #111315;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+.contact > div {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.contact small {
+  display: block;
+  font: 700 10px Manrope, sans-serif;
+  letter-spacing: 3px;
+  color: #f5dc00;
+  margin-bottom: 20px;
+}
+
+.contact h2 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.25;
+  margin: 0 0 20px;
+}
+
+.contact p {
+  max-width: 550px;
+  margin: auto;
+  color: #b9b9b3;
+  line-height: 2;
+}
+
+.contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 55px;
+  margin-top: 35px;
+  padding: 0 35px;
+  border-radius: 7px;
+  background: #f5dc00;
+  color: #111315;
+  text-decoration: none;
+  font-weight: 700;
+  transition: .25s ease;
+}
+
+.contact-button:hover {
+  background: #fff;
+  transform: translateY(-3px);
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+  .quote-section,
+  .contact {
+    padding: 65px 6%;
+  }
+
+  .quote-form {
+    grid-template-columns: 1fr;
+    padding: 22px;
+  }
+
+  .quote-form textarea,
+  .quote-form button {
+    grid-column: auto;
+  }
+
+  .quote-heading h2,
+  .contact h2 {
+    font-size: 38px;
+  }
+}
