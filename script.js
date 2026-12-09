@@ -217,3 +217,76 @@ voiceForm?.addEventListener("submit", event => {
   sendBtn.disabled = true;
   setStatus("جاري إرسال التسجيل...");
 });
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.testimonial-card {
+  background: #111315;
+  color: #f7f5ed;
+  padding: 28px;
+  border: 1px solid #333;
+  border-radius: 14px;
+}
+
+.testimonial-stars {
+  color: #f5dc00;
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.testimonial-quote {
+  line-height: 2;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.testimonial-author {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  border-top: 1px solid #444;
+  padding-top: 16px;
+  text-align: right;
+}
+
+.testimonial-author strong {
+  color: #f5dc00;
+}
+
+.testimonial-author span {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.testimonial-long details {
+  margin: 15px 0 24px;
+}
+
+.testimonial-long summary {
+  color: #f5dc00;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+.full-testimonial {
+  line-height: 2;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.full-testimonial p {
+  margin-bottom: 14px;
+}
+
+@media (max-width: 700px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
